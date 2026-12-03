@@ -288,7 +288,7 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
-		return *(new T);
+		return data_;
 	}
 	
 	///	Set the Node's data
@@ -296,6 +296,7 @@ namespace CPSC131::BST
 	void MyBST<T>::Node::setData(T data)
 	{
 		//	TODO: Your code here
+		data_ = data;
 	}
 	
 	///	Return the Node's depth to the caller
@@ -304,7 +305,7 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
-		return 0;
+		return depth_;
 	}
 	
 	///	Set the Node's depth
@@ -312,6 +313,7 @@ namespace CPSC131::BST
 	void MyBST<T>::Node::setDepth(size_t depth)
 	{
 		//	TODO: Your code here
+		depth_ = depth;
 	}
 	
 	///	Set the Node's parent pointer
@@ -319,6 +321,7 @@ namespace CPSC131::BST
 	void MyBST<T>::Node::setParent(std::shared_ptr<MyBST<T>::Node> p)
 	{
 		//	TODO: Your code here
+		parent_ = p;
 	}
 	
 	///	Return the Node's parent pointer to the caller
@@ -327,7 +330,7 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
-		return nullptr;
+		return ;
 	}
 	
 	///	Set the Node's left child pointer
