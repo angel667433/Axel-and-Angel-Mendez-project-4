@@ -444,8 +444,9 @@ namespace CPSC131::BST
 	template <class T>
 	bool MyBST<T>::Node::operator==(const Node& other)
 	{
-		//	TODO: Your code here
-		
+		if (data_ == other.data_) {
+			return true;
+		}
 		return false;
 	}
 	
