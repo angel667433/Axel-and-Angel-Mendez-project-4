@@ -402,9 +402,9 @@ namespace CPSC131::BST
 		auto clearedP = parent_;
 		auto clearedR = right_child_;
 		auto clearedL = left_child_;
-		parent_ = nullptr
-		left_child_ = nullptr
-		right_child_ = nullptr
+		parent_ = nullptr;
+		left_child_ = nullptr;
+		right_child_ = nullptr;
 
 		if (clearedR->parent_.get() == this && clearedR != nullptr) {
 			cleearedR->parent_ = nullptr;
@@ -502,6 +502,12 @@ namespace CPSC131::BST
 	MyBST<T>::MyBST(const MyBST& other)
 	{
 		//	TODO: Your code here
+		other.traverseLevelOrder(
+			[this](const MyBST<t>& t, std::shared_ptr<MyBST<T>::Node> n) -> bool {
+				this->insert(n->data_);
+				return true;
+			}
+		)
 	}
 	
 	/**
