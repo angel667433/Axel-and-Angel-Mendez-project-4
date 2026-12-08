@@ -290,6 +290,9 @@ namespace CPSC131::BST
 	MyBST<T>::Node::~Node()
 	{
 		//	TODO: Your code here
+		parent_ = nullptr;
+		left_child_ = nullptr;
+		right_child_ = nullptr;
 	}
 	
 	///	Return the Node's data to the caller, as a reference
@@ -519,6 +522,7 @@ namespace CPSC131::BST
 	MyBST<T>::~MyBST()
 	{
 		//	TODO: Your code here
+
 	}
 	
 	/**
@@ -530,8 +534,38 @@ namespace CPSC131::BST
 	void MyBST<T>::insert(T value)
 	{
 		//	TODO: Your code here
-	}
-	
+		auto n_node = std::make_shared<Node>();
+		n_node->data_ = value;
+		if (!root_) {
+			n_node->depth_ = 0;
+			root_ = n_node;
+			size_++;
+			return;
+		}
+		auto c_node = root_;
+		while (true) {
+			if (value < c_node->data_) {
+				if (!c_node->left_child_) {
+					c_node->left_child_ = n_node;
+					break
+				}
+				c_node = c_node->left_child_;
+			}
+			if (value > c_node->data_) {
+				if (!c_node->right_child_) {
+					c_node->right_child_ = n_node;
+					break
+				}
+				c_node = c_node->right_child_;
+			}
+			if (value == c_node->data_) {
+				throw ValueExistsError("Value already exists in this tree");
+			}
+		}
+		n_node->parent_ = c_node;
+		n_node->depth_ = c_node->depth_++;
+		size_++;
+}
 	/**
 	 * Find a value in the Tree, and return a reference to it.
 	 * 
