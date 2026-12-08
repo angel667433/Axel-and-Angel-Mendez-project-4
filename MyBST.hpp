@@ -478,6 +478,8 @@ namespace CPSC131::BST
 	MyBST<T>::MyBST()
 	{
 		//	TODO: Your code here
+		root_ = nullptr;
+		size_ = 0;
 	}
 	
 	/**
