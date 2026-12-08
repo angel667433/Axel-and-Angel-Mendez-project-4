@@ -640,6 +640,42 @@ namespace CPSC131::BST
 	void MyBST<T>::remove(std::shared_ptr<MyBST<T>::Node> node)
 	{
 		//	TODO: Your code here
+		if (node == nullptr) {
+			throw ValueNotFoundError("Can't take in a nullptr")
+		}
+		if (node->left_child_ && node->right_child_) {
+			auto surviving = node->right_child_;
+			while (surviving->left_child_) {
+				surviving = surviving->left_child_;
+			}
+			node->data_ = surviving->data_;
+			node = surviving;
+		}
+		auto parent = node->parent_;
+		std::shared_ptr<Node> child;
+		if (node->left_child_) {
+			child = node->left_child_
+		} else {
+			child = node->right_child_
+		}
+		if (parent == nullptr) {
+			root_ = child;
+		} else if (parent->left_child_ == node) {
+			parent->left_child_ = child;
+		} else if (parent->right_child_ == node) {
+			parent->right_child_ = child;
+		}
+		if (child != nullptr) {
+			child->parent_ = parent
+			this->traverseLevelOrder(child,
+			[](MyBST<T>&, std::shared_ptr<MyBST<T>::Node> n) -> bool {
+				n->setDepth(n->getDepth()-1);
+				return true;
+			}
+		)
+		}
+
+		
 	}
 	
 	/**
