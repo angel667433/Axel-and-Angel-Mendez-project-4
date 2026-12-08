@@ -399,7 +399,29 @@ namespace CPSC131::BST
 	void MyBST<T>::Node::clear()
 	{
 		//	TODO: Your code here
+		auto clearedP = parent_;
+		auto clearedR = right_child_;
+		auto clearedL = left_child_;
+		parent_ = nullptr
+		left_child_ = nullptr
+		right_child_ = nullptr
+
+		if (clearedR->parent_.get() == this && clearedR != nullptr) {
+			cleearedR->parent_ = nullptr;
+		}
+		if (clearedL->parent_.get() == this && clearedL != nullptr) {
+			cleearedL->parent_ = nullptr;
+		}
+		if (clearedP != nullptr) {
+			if(clearedP->left_child_.get() == this) {
+				clearedP->left_child_ = nullptr;
+			}
+			if(clearedP->right_child_.get() == this) {
+				clearedP->right_child_ = nullptr;
+			}
+		}
 	}
+
 	
 	/**
 	 * Dereferencing operator
