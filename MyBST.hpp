@@ -432,7 +432,7 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
-		return *(new T);
+		return data_;
 	}
 	
 	/**
