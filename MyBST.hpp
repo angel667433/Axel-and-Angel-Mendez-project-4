@@ -276,9 +276,10 @@ namespace CPSC131::BST
 	{
 		data_ = other.data_;
 		depth_ = other.depth_;
-		parent_ = nullptr;
-		left_child_ = nullptr;
-		right_child_ = nullptr;	}
+		parent_ = other.parent_;
+		left_child_ = other.left_child_;
+		right_child_ = other.right_child_;	
+	}
 	
 	/**
 	 * Node Destructor (DTOR)
