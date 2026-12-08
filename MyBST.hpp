@@ -576,7 +576,11 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
-		return *(new T);
+		auto found = find_node(value);
+		if (found == nullptr) {
+			throw ValueNotFoundError("Value does not exist in this tree");
+		}
+		return found->data_;
 	}
 	
 	/**
