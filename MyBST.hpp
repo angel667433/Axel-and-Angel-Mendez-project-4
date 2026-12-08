@@ -340,7 +340,7 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
-		return ;
+		return parent_;
 	}
 	
 	///	Set the Node's left child pointer
