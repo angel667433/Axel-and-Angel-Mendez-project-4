@@ -348,6 +348,7 @@ namespace CPSC131::BST
 	void MyBST<T>::Node::setLeftChild(std::shared_ptr<MyBST<T>::Node> lc)
 	{
 		//	TODO: Your code here
+		left_child_ = lc;
 	}
 	
 	///	Return the Node's left child pointer to the caller
@@ -356,7 +357,7 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
-		return nullptr;
+		return left_child_;
 	}
 	
 	///	Set the Node's right child pointer
@@ -364,6 +365,7 @@ namespace CPSC131::BST
 	void MyBST<T>::Node::setRightChild(std::shared_ptr<MyBST<T>::Node> rc)
 	{
 		//	TODO: Your code here
+		right_child_ = rc;
 	}
 	
 	///	Return the Node's right child pointer to the caller
@@ -372,7 +374,7 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
-		return nullptr;
+		return right_child_;
 	}
 	
 	/**
