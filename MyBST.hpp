@@ -594,8 +594,21 @@ namespace CPSC131::BST
 	std::shared_ptr<class MyBST<T>::Node> MyBST<T>::find_node(T value) const
 	{
 		//	TODO: Your code here
-		
+		auto c_node = root_;
+		while (c_node) {
+			if (value < c_node->data_) {
+				c_node = c_node->left_child_
+			}
+			if (value > c_node->data_) {
+				c_node = c_node->right_child_
+			}
+			if (value == c_node->data_) {
+				return c_node;
+			}
+		}
 		return nullptr;
+
+
 	}
 	
 	/**
