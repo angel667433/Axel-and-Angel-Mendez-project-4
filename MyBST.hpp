@@ -249,9 +249,15 @@ namespace CPSC131::BST
 
 	///	Node Constructor (CTOR)
 	template <class T>
-	MyBST<T>::Node::Node()
+	MyBST<T>::Node::Node() 
 	{
 		//	TODO: Your code here
+		data_ = {};
+		depth_ = 0;
+		parent_ = nullptr;
+		left_child_ = nullptr;
+		right_child_ = nullptr;
+
 	}
 	
 	/**
@@ -268,8 +274,11 @@ namespace CPSC131::BST
 	template <class T>
 	MyBST<T>::Node::Node(const MyBST<T>::Node& other)
 	{
-		//	TODO: Your code here
-	}
+		data_ = other.data_;
+		depth_ = other.depth_;
+		parent_ = nullptr;
+		left_child_ = nullptr;
+		right_child_ = nullptr;	}
 	
 	/**
 	 * Node Destructor (DTOR)
