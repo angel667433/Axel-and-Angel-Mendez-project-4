@@ -191,7 +191,7 @@ namespace CPSC131::Databases::Dinosaurs
 	{
 		//	TODO: Your code here
 		
-		return 0;
+		return tree_.computeHeight();
 	}
 	
 	///	Return the number of records in the database
