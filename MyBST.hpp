@@ -697,7 +697,7 @@ namespace CPSC131::BST
 	bool MyBST<T>::exists(T value) const
 	{
 		//	TODO: Your code here
-		
+		return find_node(value) != nullptr;	
 		
 
 	}
@@ -708,7 +708,7 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
-		return nullptr;
+		return root_;
 	}
 	
 	/// Return true if the specified Node is the root Node
