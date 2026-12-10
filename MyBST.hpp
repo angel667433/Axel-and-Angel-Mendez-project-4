@@ -1088,8 +1088,11 @@ namespace CPSC131::BST
 	size_t MyBST<T>::computeHeight()
 	{
 		//	TODO: Your code here
-		
-		return 0;
+		auto deep_n = getDeepestLeaf();
+		if (deep_n == nullptr) {
+			return 0;
+		}
+		return deep_n->getDepth();
 	}
 	
 	/**
@@ -1204,7 +1207,22 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
-		return false;
+			std::function<bool(std::shared_ptr<Node>,std::shared_ptr<Node>)> equal = [&equal](std:shared_ptr<Node> node1, std::shared_ptr<Node> node2) {
+			if(!node1 && !node2) {
+				return true;
+			}
+			if(!node1 || !node2) {
+				return false;
+			}
+			if(!(node1.getData() == node2.getData())) {
+				return false;
+			}
+			if (equal(node1.getLeftChild(),node2.getLeftChild()) && 
+				equal(node1.getRightChild(),node2.getRightChild())) {
+					return true;
+				}	
+		};
+		equal(root_,other.root_);
 	}
 	
 	/// Return true if the Trees are not equal (opposite of ==)
@@ -1213,7 +1231,7 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
-		return false;
+		return !(*this == other); 
 	}
 	
 	/**
