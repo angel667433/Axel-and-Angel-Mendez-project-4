@@ -625,6 +625,12 @@ namespace CPSC131::BST
 	void MyBST<T>::remove(T value)
 	{
 		//	TODO: Your code here
+		
+		auto node = find_node(value);
+		if(!node) {
+			throw std::ValueNotFoundError("Value does not exsist in the tree.");
+		}
+		remove(node);
 	}
 	
 	/**
@@ -692,7 +698,8 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
-		return false;
+		
+
 	}
 	
 	/// Return the root Node pointer to the caller
