@@ -821,6 +821,12 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
+		if(!hasParent(node)) {
+			return false;
+		}
+		if(node->getParent->getLeftChild == node) {
+			return true;
+		}
 		return false;
 	}
 	
