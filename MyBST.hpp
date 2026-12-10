@@ -521,6 +521,8 @@ namespace CPSC131::BST
 	MyBST<T>::~MyBST()
 	{
 		//	TODO: Your code here
+		
+		clear();
 
 	}
 	
