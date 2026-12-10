@@ -214,6 +214,7 @@ namespace CPSC131::Databases::Dinosaurs
 	void MyDinosaurDatabase::clear()
 	{
 		//	TODO: Your code here
+		tree_.clear()
 	}
 	
 	///	Return a reference to the internal binary search tree
