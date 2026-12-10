@@ -410,10 +410,10 @@ namespace CPSC131::BST
 		right_child_ = nullptr;
 
 		if (clearedR->parent_.get() == this && clearedR != nullptr) {
-			cleearedR->parent_ = nullptr;
+			clearedR->parent_ = nullptr;
 		}
 		if (clearedL->parent_.get() == this && clearedL != nullptr) {
-			cleearedL->parent_ = nullptr;
+			clearedL->parent_ = nullptr;
 		}
 		if (clearedP != nullptr) {
 			if(clearedP->left_child_.get() == this) {
@@ -506,11 +506,10 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		other.traverseLevelOrder(
-			[this](const MyBST<t>& t, std::shared_ptr<MyBST<T>::Node> n) -> bool {
+			[this](const MyBST<T>& t, std::shared_ptr<MyBST<T>::Node> n) -> bool {
 				this->insert(n->data_);
 				return true;
-			}
-		)
+			});
 	}
 	
 	/**
@@ -547,19 +546,19 @@ namespace CPSC131::BST
 			if (value < c_node->data_) {
 				if (!c_node->left_child_) {
 					c_node->left_child_ = n_node;
-					break
+					break;
 				}
 				c_node = c_node->left_child_;
 			}
 			if (value > c_node->data_) {
 				if (!c_node->right_child_) {
 					c_node->right_child_ = n_node;
-					break
+					break;
 				}
 				c_node = c_node->right_child_;
 			}
 			if (value == c_node->data_) {
-				throw std::ValueExistsError("Value already exists in this tree");
+				throw ValueExistsError("Value already exists in this tree");
 			}
 		}
 		n_node->parent_ = c_node;
@@ -578,7 +577,7 @@ namespace CPSC131::BST
 		
 		auto found = find_node(value);
 		if (found == nullptr) {
-			throw std::ValueNotFoundError("Value does not exist in this tree");
+			throw ValueNotFoundError("Value does not exist in this tree");
 		}
 		return found->data_;
 	}
@@ -601,10 +600,10 @@ namespace CPSC131::BST
 		auto c_node = root_;
 		while (c_node) {
 			if (value < c_node->data_) {
-				c_node = c_node->left_child_
+				c_node = c_node->left_child_;
 			}
 			if (value > c_node->data_) {
-				c_node = c_node->right_child_
+				c_node = c_node->right_child_;
 			}
 			if (value == c_node->data_) {
 				return c_node;
@@ -628,7 +627,7 @@ namespace CPSC131::BST
 		
 		auto node = find_node(value);
 		if(!node) {
-			throw std::ValueNotFoundError("Value does not exsist in the tree.");
+			throw ValueNotFoundError("Value does not exsist in the tree.");
 		}
 		remove(node);
 	}
