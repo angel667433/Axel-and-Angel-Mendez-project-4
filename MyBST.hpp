@@ -1039,6 +1039,9 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
+		if (size_ == 0) {
+			return true;
+		}
 		return false;
 	}
 	
