@@ -113,6 +113,7 @@ namespace CPSC131::Databases::Dinosaurs
 	)
 	{
 		//	TODO: Your code here
+		tree_.traverseInOrder(callback);
 	}
 	
 	/**
@@ -127,6 +128,7 @@ namespace CPSC131::Databases::Dinosaurs
 	)
 	{
 		//	TODO: Your code here
+		tree_.traversePostOrder(callback);
 	}
 	
 	/**
