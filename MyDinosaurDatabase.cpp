@@ -71,7 +71,7 @@ namespace CPSC131::Databases::Dinosaurs
 	///	Remove a Dinosaur entry from the database.
 	void MyDinosaurDatabase::remove(const Dinosaur& dino)
 	{
-		//	TODO: Your code here
+		tree_.remove(dino);
 	}
 	
 	///	Iterate all Dinosaur records using pre-order traversal.
@@ -83,6 +83,7 @@ namespace CPSC131::Databases::Dinosaurs
 	)
 	{
 		//	TODO: Your code here
+		tree_.traversePreOrder(callback);
 	}
 	
 	/**
