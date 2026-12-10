@@ -857,7 +857,8 @@ namespace CPSC131::BST
 		if(node->getParent->getRightChild == node) {
 			return true;
 		}
-		return false;	}
+		return false;	
+	}
 	
 	///	Return true if the specified Node has a right child
 	template <class T>
@@ -865,6 +866,12 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
+		if(!node) {
+			return false;
+		}
+		if(node->getRightChild) {
+			return true;
+		}
 		return false;
 	}
 	
