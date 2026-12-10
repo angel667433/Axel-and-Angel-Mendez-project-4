@@ -47,7 +47,7 @@ namespace CPSC131::Databases::Dinosaurs
 	{
 		//	TODO: Your code here
 		
-		return tree_.exist(dino);
+		return tree_.exists(dino);
 	}
 	
 	/**
@@ -214,7 +214,7 @@ namespace CPSC131::Databases::Dinosaurs
 	void MyDinosaurDatabase::clear()
 	{
 		//	TODO: Your code here
-		tree_.clear()
+		tree_.clear();
 	}
 	
 	///	Return a reference to the internal binary search tree
