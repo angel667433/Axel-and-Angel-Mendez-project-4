@@ -98,6 +98,7 @@ namespace CPSC131::Databases::Dinosaurs
 	) const
 	{
 		//	TODO: Your code here
+		tree_.traverseInOrder(callback);
 	}
 	
 	/**
