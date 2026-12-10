@@ -3,11 +3,17 @@
 
 /**
  * Work on this code!
- * Name: Angel Mendez and Axel Mendez
- * CWID: 823650395 882349616
- * Email: angel667433@csu.fullerton.edu and axelmendez21@csu.fullerton.edu
+ * Name: Angel Mendez
+ * CWID: 823650395
+ * Email: angel667433@csu.fullerton.edu
  */
 
+/**
+ * Partner
+ * Name: Axel Mendez
+ * CWID: 882349616
+ * Email: axel.mendez21@csu.fullerton.edu
+ */
 
 /**
  * ***** TEST COVERAGE BOUNTY *****
