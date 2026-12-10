@@ -559,7 +559,7 @@ namespace CPSC131::BST
 				c_node = c_node->right_child_;
 			}
 			if (value == c_node->data_) {
-				throw ValueExistsError("Value already exists in this tree");
+				throw std::ValueExistsError("Value already exists in this tree");
 			}
 		}
 		n_node->parent_ = c_node;
@@ -578,7 +578,7 @@ namespace CPSC131::BST
 		
 		auto found = find_node(value);
 		if (found == nullptr) {
-			throw ValueNotFoundError("Value does not exist in this tree");
+			throw std::ValueNotFoundError("Value does not exist in this tree");
 		}
 		return found->data_;
 	}
