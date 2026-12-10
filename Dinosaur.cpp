@@ -90,6 +90,9 @@ namespace CPSC131::Databases::Dinosaurs
 	{
 		// TODO: Your code here
 		
+		if (id_ == other.id_) {
+			return true;
+		}
 		return false;
 	}
 	
@@ -98,7 +101,7 @@ namespace CPSC131::Databases::Dinosaurs
 	{
 		// TODO: Your code here
 		
-		return false;
+		return !(this == other);
 	}
 	
 	/**
@@ -115,6 +118,9 @@ namespace CPSC131::Databases::Dinosaurs
 	{
 		// TODO: Your code here
 		
+		if (id_ > other.id_) {
+			return true;
+		}
 		return false;
 	}
 	
