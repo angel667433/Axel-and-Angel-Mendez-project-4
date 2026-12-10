@@ -923,7 +923,18 @@ namespace CPSC131::BST
 		std::function<void(const MyBST<T>&, std::shared_ptr<MyBST<T>::Node>)> callback
 	) const
 	{
-		//	TODO: Your code here
+		//	TODO: Your code 
+		std::function<void(std::shared_ptr<Node>)> in = [this, &callback, &in](std:shared_ptr<Node> node) {
+			if(!node) {
+				return;
+			}
+			auto leftChild = node->getLeftChild;
+			auto rightChild = node->getRightChild;
+			in(left_child_);
+			callback(*this, N);
+			in(right_child_);
+		};
+		in(root_);
 	}
 	
 	/**
