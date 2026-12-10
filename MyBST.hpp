@@ -757,7 +757,7 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
-		return false;
+		return isInternal(node);
 	}
 	
 	///	Return true if the specified Node has a parent
@@ -766,6 +766,9 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
+		if(node != nullptr && node->getParent() != nullptr ) {
+			return true;
+		}
 		return false;
 	}
 	
