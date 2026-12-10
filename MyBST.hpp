@@ -836,6 +836,12 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
+		if(!node) {
+			return false;
+		}
+		if(node->getLeftChild) {
+			return true;
+		}
 		return false;
 	}
 	
