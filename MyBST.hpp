@@ -4,7 +4,7 @@
 /**
  * Work on this code!
  * Name: Angel Mendez and Axel Mendez
- * CWID: 823650395 and 882349616
+ * CWID: 823650395 882349616
  * Email: angel667433@csu.fullerton.edu and axelmendez21@csu.fullerton.edu
  */
 
