@@ -680,13 +680,14 @@ namespace CPSC131::BST
 				n->setDepth(n->getDepth()-1);
 				return true;
 			});
+			}
 			
 		node->parent_ = nullptr;
 		node->left_child_ = nullptr;
 		node->right_child_ = nullptr;
 		size_--;
 
-		}
+		
 
 		
 	}
