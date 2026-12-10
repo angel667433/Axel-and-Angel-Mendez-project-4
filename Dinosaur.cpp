@@ -64,6 +64,17 @@ namespace CPSC131::Databases::Dinosaurs
 	{
 		// TODO: Your code here
 		
+		id_ = other.id_;
+		name_ = other.name_;
+		diet_ = other.diet_;
+		period_ = other.period_;
+		lived_in_ = other.lived_in_;
+		type_ = other.type_;
+		length_ = other.length_;
+		taxonomy_ = other.taxonomy_;
+		named_by_ = oher.named_by_;
+		species_ = other.species_;
+		link_ = other.link_;
 		return *this;
 	}
 	
