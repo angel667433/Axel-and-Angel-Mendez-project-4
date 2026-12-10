@@ -673,6 +673,11 @@ namespace CPSC131::BST
 				return true;
 			}
 		)
+		node->parent_ = nullptr;
+		node->left_child_ = nullptr;
+		node->right_child_ = nullptr;
+		size_--;
+
 		}
 
 		
