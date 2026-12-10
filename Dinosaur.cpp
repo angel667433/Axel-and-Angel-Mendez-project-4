@@ -47,7 +47,7 @@ namespace CPSC131::Databases::Dinosaurs
 		type_ = other.type_;
 		length_ = other.length_;
 		taxonomy_ = other.taxonomy_;
-		named_by_ = oher.named_by_;
+		named_by_ = other.named_by_;
 		species_ = other.species_;
 		link_ = other.link_;
 	}
@@ -72,7 +72,7 @@ namespace CPSC131::Databases::Dinosaurs
 		type_ = other.type_;
 		length_ = other.length_;
 		taxonomy_ = other.taxonomy_;
-		named_by_ = oher.named_by_;
+		named_by_ = other.named_by_;
 		species_ = other.species_;
 		link_ = other.link_;
 		return *this;
@@ -101,7 +101,10 @@ namespace CPSC131::Databases::Dinosaurs
 	{
 		// TODO: Your code here
 		
-		return !(this == other);
+		if(id_ != other.id_) {
+			return true;
+		}
+		return false;
 	}
 	
 	/**
@@ -283,7 +286,7 @@ namespace CPSC131::Databases::Dinosaurs
 	void Dinosaur::setLink(std::string s)
 	{
 		// TODO: Your code here
-		link_ = s
+		link_ = s;
 	}
 	std::string Dinosaur::getLink()
 	{
