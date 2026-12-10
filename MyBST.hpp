@@ -725,7 +725,9 @@ namespace CPSC131::BST
 	bool MyBST<T>::isInternal(const std::shared_ptr<MyBST<T>::Node>& node) const
 	{
 		//	TODO: Your code here
-		
+		if(getChildCount(node) > 0) {
+			return true;
+		}
 		return false;
 	}
 	
@@ -734,7 +736,6 @@ namespace CPSC131::BST
 	bool MyBST<T>::isExternal(const std::shared_ptr<MyBST<T>::Node>& node) const
 	{
 		//	TODO: Your code here
-		
 		return false;
 	}
 	
@@ -744,6 +745,9 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
+			if(getChildCount(node) = 0 && node != nullptr) {
+			return true;
+		}
 		return false;
 	}
 	
