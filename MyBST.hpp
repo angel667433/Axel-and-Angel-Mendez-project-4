@@ -745,7 +745,7 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
-			if(getChildCount(node) = 0 && node != nullptr) {
+			if(getChildCount(node) == 0 && node != nullptr) {
 			return true;
 		}
 		return false;
@@ -797,6 +797,9 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
+		if(node != nullptr && getChildCount(node) == 1) {
+			return true;
+		}
 		return false;
 	}
 	
