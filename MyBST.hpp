@@ -824,7 +824,7 @@ namespace CPSC131::BST
 		if(!hasParent(node)) {
 			return false;
 		}
-		if(node->getParent->getLeftChild == node) {
+		if(node->getParent()->getLeftChild() == node) {
 			return true;
 		}
 		return false;
@@ -839,7 +839,7 @@ namespace CPSC131::BST
 		if(!node) {
 			return false;
 		}
-		if(node->getLeftChild) {
+		if(node->getLeftChild()) {
 			return true;
 		}
 		return false;
@@ -854,7 +854,7 @@ namespace CPSC131::BST
 		if(!hasParent(node)) {
 			return false;
 		}
-		if(node->getParent->getRightChild == node) {
+		if(node->getParent()->getRightChild() == node) {
 			return true;
 		}
 		return false;	
@@ -869,7 +869,7 @@ namespace CPSC131::BST
 		if(!node) {
 			return false;
 		}
-		if(node->getRightChild) {
+		if(node->getRightChild()) {
 			return true;
 		}
 		return false;
