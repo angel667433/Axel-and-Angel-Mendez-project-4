@@ -39,7 +39,7 @@ namespace CPSC131::Databases::Dinosaurs
 	void MyDinosaurDatabase::insert(const Dinosaur& dino)
 	{
 		//	TODO: Your code here
-		tree_->insert(dino);
+		tree_.insert(dino);
 	}
 	
 	///	Check if a Dinosaur record exists in the database
@@ -47,7 +47,7 @@ namespace CPSC131::Databases::Dinosaurs
 	{
 		//	TODO: Your code here
 		
-		tree_->exist(dino);
+		return tree_.exist(dino);
 	}
 	
 	/**
@@ -65,7 +65,7 @@ namespace CPSC131::Databases::Dinosaurs
 	{
 		//	TODO: Your code here
 		
-		return *(new Dinosaur);
+		return tree_.find(dino);
 	}
 	
 	///	Remove a Dinosaur entry from the database.
