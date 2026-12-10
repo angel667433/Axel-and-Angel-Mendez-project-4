@@ -736,7 +736,7 @@ namespace CPSC131::BST
 	bool MyBST<T>::isExternal(const std::shared_ptr<MyBST<T>::Node>& node) const
 	{
 		//	TODO: Your code here
-		return false;
+		return isLeaf(node);
 	}
 	
 	///	Return true if the specified Node is a leaf
