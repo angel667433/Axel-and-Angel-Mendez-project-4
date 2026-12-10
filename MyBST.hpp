@@ -552,19 +552,19 @@ namespace CPSC131::BST
 				}
 				c_node = c_node->left_child_;
 			}
-			if (value > c_node->data_) {
+			else if (value > c_node->data_) {
 				if (!c_node->right_child_) {
 					c_node->right_child_ = n_node;
 					break;
 				}
 				c_node = c_node->right_child_;
 			}
-			if (value == c_node->data_) {
+			else {
 				throw ValueExistsError("Value already exists in this tree");
 			}
 		}
 		n_node->parent_ = c_node;
-		n_node->depth_ = c_node->depth_++;
+		n_node->depth_ = c_node->depth_ + 1;
 		size_++;
 }
 	/**
@@ -601,15 +601,16 @@ namespace CPSC131::BST
 		//	TODO: Your code here
 		auto c_node = root_;
 		while (c_node) {
-			if (value < c_node->data_) {
-				c_node = c_node->left_child_;
-			}
-			if (value > c_node->data_) {
-				c_node = c_node->right_child_;
-			}
 			if (value == c_node->data_) {
 				return c_node;
 			}
+			else if (value < c_node->data_) {
+				c_node = c_node->left_child_;
+			}
+			else {
+				c_node = c_node->right_child_;
+			}
+			
 		}
 		return nullptr;
 
