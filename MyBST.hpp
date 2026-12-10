@@ -892,6 +892,17 @@ namespace CPSC131::BST
 	)
 	{
 		//	TODO: Your code here
+		std::function<void(std::shared_ptr<Node>)> preorder = [this, &callback, &preorder](std:shared_ptr<Node> node) {
+			if(!node) {
+				return;
+			}
+			auto leftChild = node->getLeftChild;
+			auto rightChild = node->getRightChild;
+			callback(*this, N);
+			preorder(left_child_);
+			preorder(right_child_);
+		};
+		preorder(root_);
 	}
 	
 	/**
