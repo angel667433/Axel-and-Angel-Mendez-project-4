@@ -1,8 +1,8 @@
-# Project - My Dinosaur Database (BST)
+# Project - Dino Database
 
 Our submission for Project 4 BST for cpsc 131 Data Structures.
 
-# Our information
+# My information
 
 * Name: Angel Mendez and Axel Mendez
 * CWID: 823650395 and 882349616
