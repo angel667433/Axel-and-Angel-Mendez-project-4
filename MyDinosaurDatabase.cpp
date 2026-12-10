@@ -222,7 +222,7 @@ namespace CPSC131::Databases::Dinosaurs
 	{
 		//	TODO: Your code here
 		
-		return *(new DinoTree);
+		return tree_;
 	}
 }
 
