@@ -771,7 +771,17 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
-		return 0;
+		if(node == nullptr) {
+			return 0;
+		}
+		size_t childcount = 0;
+		if (node_->getLeftChild) {
+			childcount++;
+		}
+		if (node_.getRightChild) {
+			childcount++;
+		}
+		return childcount
 	}
 	
 	///	Return true if the specified Node has exactly one child
