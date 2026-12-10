@@ -1028,7 +1028,7 @@ namespace CPSC131::BST
 		//	TODO: Your code here
 		traversePostOrder([](MyBST<T>&, std::shared_ptr<Node> n)) {
 			n->clear();
-		}
+		};
 		root_ = nullptr;
 		size_ = 0;
 	}
@@ -1054,8 +1054,7 @@ namespace CPSC131::BST
 	size_t MyBST<T>::size() const
 	{
 		//	TODO: Your code here
-		
-		return 0;
+		return size_
 	}
 	
 	/**
@@ -1069,7 +1068,15 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
-		return nullptr;
+		std::shared_ptr deepest = nullptr;
+
+		traverseLevelOrder([](MyBST<T>&, std::shared_ptr<>Node> n)) -> bool {
+			if (!deepest || node->getDepth() > deepest.getDepth()) {
+				deepest = node;
+			}
+			return true;
+		};
+		return deepest;
 	}
 	
 	/**
