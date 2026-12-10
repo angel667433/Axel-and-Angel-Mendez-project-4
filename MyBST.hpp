@@ -717,7 +717,7 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
-		return false;
+		return node == root_;
 	}
 	
 	///	Return true if the specified Node is internal
