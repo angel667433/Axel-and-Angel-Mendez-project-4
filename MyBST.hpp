@@ -781,10 +781,10 @@ namespace CPSC131::BST
 			return 0;
 		}
 		size_t childcount = 0;
-		if (node->getLeftChild) {
+		if (node->getLeftChild()) {
 			childcount++;
 		}
-		if (node.getRightChild) {
+		if (node->getRightChild()) {
 			childcount++;
 		}
 		return childcount;
@@ -1025,9 +1025,9 @@ namespace CPSC131::BST
 	void MyBST<T>::clear()
 	{
 		//	TODO: Your code here
-		traversePostOrder([](MyBST<T>&, std::shared_ptr<Node> n)) {
+		traversePostOrder([](MyBST<T>&, std::shared_ptr<Node> n) {
 			n->clear();
-		};
+		});
 		root_ = nullptr;
 		size_ = 0;
 	}
@@ -1053,7 +1053,7 @@ namespace CPSC131::BST
 	size_t MyBST<T>::size() const
 	{
 		//	TODO: Your code here
-		return size_
+		return size_;
 	}
 	
 	/**
@@ -1067,14 +1067,14 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
-		std::shared_ptr deepest = nullptr;
+		std::shared_ptr<Node> deepest = nullptr;
 
-		traverseLevelOrder([](MyBST<T>&, std::shared_ptr<>Node> n)) -> bool {
-			if (!deepest || node->getDepth() > deepest.getDepth()) {
-				deepest = node;
+		traverseLevelOrder([&deepest](MyBST<T>&, std::shared_ptr<Node> n) -> bool {
+			if (!deepest || n->getDepth() > deepest->getDepth()) {
+				deepest = n;
 			}
 			return true;
-		};
+		});
 		return deepest;
 	}
 	
@@ -1206,22 +1206,23 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
-			std::function<bool(std::shared_ptr<Node>,std::shared_ptr<Node>)> equal = [&equal](std:shared_ptr<Node> node1, std::shared_ptr<Node> node2) {
+		std::function<bool(std::shared_ptr<Node>,std::shared_ptr<Node>)> equal = [&equal](std::shared_ptr<Node> node1, std::shared_ptr<Node> node2) ->bool{
 			if(!node1 && !node2) {
 				return true;
 			}
 			if(!node1 || !node2) {
 				return false;
 			}
-			if(!(node1.getData() == node2.getData())) {
+			if(!(node1->getData() == node2->getData())) {
 				return false;
 			}
-			if (equal(node1.getLeftChild(),node2.getLeftChild()) && 
-				equal(node1.getRightChild(),node2.getRightChild())) {
+			if (equal(node1->getLeftChild(),node2->getLeftChild()) && 
+				equal(node1->getRightChild(),node2->getRightChild())) {
 					return true;
 				}	
+			return false;
 		};
-		equal(root_,other.root_);
+		return equal(root_,other.root_);
 	}
 	
 	/// Return true if the Trees are not equal (opposite of ==)
@@ -1245,7 +1246,7 @@ namespace CPSC131::BST
 		//	TODO: Your code here
 		clear();
 		traverseLevelOrder([this](const MyBST<T>&, std::shared_ptr<Node> n) -> bool {
-			insert(node->getData());
+			insert(n->getData());
 			return true;
 		});
 		return *this;
