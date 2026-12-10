@@ -143,6 +143,7 @@ namespace CPSC131::Databases::Dinosaurs
 	)
 	{
 		//	TODO: Your code here
+		tree_.traverseLevelOrder(callback);
 	}
 	
 	/**
