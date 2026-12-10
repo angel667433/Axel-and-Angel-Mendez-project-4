@@ -47,7 +47,7 @@ namespace CPSC131::Databases::Dinosaurs
 	{
 		//	TODO: Your code here
 		
-		return false;
+		tree_->exist(dino);
 	}
 	
 	/**
