@@ -147,7 +147,10 @@ namespace CPSC131::Databases::Dinosaurs
 	{
 		// TODO: Your code here
 		
-		return !(this >= other);
+		if (id_ < other.id_) {
+			return true; 
+		}
+		return false;
 	}
 	
 	///	Less-than-or-equal comparison operator
@@ -155,7 +158,10 @@ namespace CPSC131::Databases::Dinosaurs
 	{
 		// TODO: Your code here
 		
-		return !(this > other);
+		if (id_ <= other.id_) {
+			return true; 
+		}
+		return false;
 	}
 	
 	/********************************************
