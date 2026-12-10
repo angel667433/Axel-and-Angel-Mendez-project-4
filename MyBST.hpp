@@ -646,7 +646,7 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		if (node == nullptr) {
-			throw ValueNotFoundError("Can't take in a nullptr")
+			throw ValueNotFoundError("Can't take in a nullptr");
 		}
 		if (node->left_child_ && node->right_child_) {
 			auto surviving = node->right_child_;
@@ -659,9 +659,9 @@ namespace CPSC131::BST
 		auto parent = node->parent_;
 		std::shared_ptr<Node> child;
 		if (node->left_child_) {
-			child = node->left_child_
+			child = node->left_child_;
 		} else {
-			child = node->right_child_
+			child = node->right_child_;
 		}
 		if (parent == nullptr) {
 			root_ = child;
@@ -671,13 +671,13 @@ namespace CPSC131::BST
 			parent->right_child_ = child;
 		}
 		if (child != nullptr) {
-			child->parent_ = parent
+			child->parent_ = parent;
 			this->traverseLevelOrder(child,
 			[](MyBST<T>&, std::shared_ptr<MyBST<T>::Node> n) -> bool {
 				n->setDepth(n->getDepth()-1);
 				return true;
-			}
-		)
+			});
+			
 		node->parent_ = nullptr;
 		node->left_child_ = nullptr;
 		node->right_child_ = nullptr;
@@ -781,13 +781,13 @@ namespace CPSC131::BST
 			return 0;
 		}
 		size_t childcount = 0;
-		if (node_->getLeftChild) {
+		if (node->getLeftChild) {
 			childcount++;
 		}
-		if (node_.getRightChild) {
+		if (node.getRightChild) {
 			childcount++;
 		}
-		return childcount
+		return childcount;
 	}
 	
 	///	Return true if the specified Node has exactly one child
@@ -891,15 +891,15 @@ namespace CPSC131::BST
 	)
 	{
 		//	TODO: Your code here
-		std::function<void(std::shared_ptr<Node>)> preorder = [this, &callback, &preorder](std:shared_ptr<Node> node) {
+		std::function<void(std::shared_ptr<Node>)> preorder = [this, &callback, &preorder](std::shared_ptr<Node> node) {
 			if(!node) {
 				return;
 			}
 			auto leftChild = node->getLeftChild();
 			auto rightChild = node->getRightChild();
-			callback(*this, N);
-			preorder(left_child_);
-			preorder(right_child_);
+			callback(*this, node);
+			preorder(leftChild);
+			preorder(rightChild);
 		};
 		preorder(root_);
 	}
@@ -923,15 +923,15 @@ namespace CPSC131::BST
 	) const
 	{
 		//	TODO: Your code 
-		std::function<void(std::shared_ptr<Node>)> in = [this, &callback, &in](std:shared_ptr<Node> node) {
+		std::function<void(std::shared_ptr<Node>)> in = [this, &callback, &in](std::shared_ptr<Node> node) {
 			if(!node) {
 				return;
 			}
 			auto leftChild = node->getLeftChild();
 			auto rightChild = node->getRightChild();
-			in(left_child_);
-			callback(*this, N);
-			in(right_child_);
+			in(leftChild);
+			callback(*this, node);
+			in(rightChild);
 		};
 		in(root_);
 	}
@@ -946,15 +946,15 @@ namespace CPSC131::BST
 	)
 	{
 		//	TODO: Your code here
-		std::function<void(std::shared_ptr<Node>)> in = [this, &callback, &in](std:shared_ptr<Node> node) {
+		std::function<void(std::shared_ptr<Node>)> in = [this, &callback, &in](std::shared_ptr<Node> node) {
 			if(!node) {
 				return;
 			}
 			auto leftChild = node->getLeftChild();
 			auto rightChild = node->getRightChild();
-			in(left_child_);
-			callback(*this, N);
-			in(right_child_);
+			in(leftChild);
+			callback(*this, node);
+			in(rightChild);
 		};
 		in(root_);
 		
@@ -970,15 +970,15 @@ namespace CPSC131::BST
 	)
 	{
 		//	TODO: Your code here
-		std::function<void(std::shared_ptr<Node>)> post = [this, &callback, &post](std:shared_ptr<Node> node) {
+		std::function<void(std::shared_ptr<Node>)> post = [this, &callback, &post](std::shared_ptr<Node> node) {
 			if(!node) {
 				return;
 			}
 			auto leftChild = node->getLeftChild();
 			auto rightChild = node->getRightChild();
-			post(left_child_);
-			post(right_child_);
-			callback(*this, N);
+			post(leftChild);
+			post(rightChild);
+			callback(*this, node);
 		};
 		post(root_);
 	}
