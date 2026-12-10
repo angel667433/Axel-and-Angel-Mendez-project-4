@@ -1091,7 +1091,7 @@ namespace CPSC131::BST
 		if (deep_n == nullptr) {
 			return 0;
 		}
-		return deep_n->getDepth();
+		return deep_n->getDepth() + 1;
 	}
 	
 	/**
