@@ -119,7 +119,7 @@ namespace CPSC131::Databases::Dinosaurs
 		// TODO: Your code here
 		
 		if (id_ > other.id_) {
-			return true;
+			return true; 
 		}
 		return false;
 	}
@@ -133,6 +133,9 @@ namespace CPSC131::Databases::Dinosaurs
 	{
 		// TODO: Your code here
 		
+		if (id_ >= other.id_) {
+			return true; 
+		}
 		return false;
 	}
 	
@@ -141,7 +144,7 @@ namespace CPSC131::Databases::Dinosaurs
 	{
 		// TODO: Your code here
 		
-		return false;
+		return !(this >= other);
 	}
 	
 	///	Less-than-or-equal comparison operator
@@ -149,7 +152,7 @@ namespace CPSC131::Databases::Dinosaurs
 	{
 		// TODO: Your code here
 		
-		return false;
+		return !(this > other);
 	}
 	
 	/********************************************
@@ -158,6 +161,7 @@ namespace CPSC131::Databases::Dinosaurs
 	void Dinosaur::setID(size_t id)
 	{
 		// TODO: Your code here
+		id_ = id;
 	}
 	
 	size_t Dinosaur::getID()
