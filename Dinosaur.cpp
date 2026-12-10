@@ -183,7 +183,7 @@ namespace CPSC131::Databases::Dinosaurs
 	void Dinosaur::setName(string s)
 	{
 		// TODO: Your code here
-		name_ = s
+		name_ = s;
 	}
 	
 	string Dinosaur::getName()
