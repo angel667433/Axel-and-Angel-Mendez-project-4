@@ -187,100 +187,109 @@ namespace CPSC131::Databases::Dinosaurs
 	void Dinosaur::setDiet(string s)
 	{
 		// TODO: Your code here
+		diet_ = s;
 	}
 	string Dinosaur::getDiet()
 	{
 		// TODO: Your code here
 		
-		return "";
+		return diet_;
 	}
 	
 	void Dinosaur::setPeriod(string s)
 	{
 		// TODO: Your code here
+		period_ = s;
 	}
 	string Dinosaur::getPeriod()
 	{
 		// TODO: Your code here
 		
-		return "";
+		return period_;
 	}
 	
 	void Dinosaur::setLivedIn(string s)
 	{
 		// TODO: Your code here
+		lived_in_ = s;
 	}
 	string Dinosaur::getLivedIn()
 	{
 		// TODO: Your code here
 		
-		return "";
+		return lived_in_;
 	}
 	
 	void Dinosaur::setType(string s)
 	{
 		// TODO: Your code here
+		type_ = s;
 	}
 	string Dinosaur::getType()
 	{
 		// TODO: Your code here
 		
-		return "";
+		return type_;
 	}
 	
 	void Dinosaur::setLength(std::string s)
 	{
 		// TODO: Your code here
+		length_ = s;
 	}
 	std::string Dinosaur::getLength()
 	{
 		// TODO: Your code here
 		
-		return "";
+		return length_;
 	}
 	
 	void Dinosaur::setTaxonomy(std::string s)
 	{
 		// TODO: Your code here
+		taxonomy_ = s;
 	}
 	std::string Dinosaur::getTaxonomy()
 	{
 		// TODO: Your code here
 		
-		return "";
+		return taxonomy_;
 	}
 	
 	void Dinosaur::setNamedBy(std::string s)
 	{
 		// TODO: Your code here
+		named_by_ = s;
 	}
 	std::string Dinosaur::getNamedBy()
 	{
 		// TODO: Your code here
 		
-		return "";
+		return named_by_;
 	}
 	
 	void Dinosaur::setSpecies(std::string s)
 	{
 		// TODO: Your code here
+		species_ = s;
 	}
 	std::string Dinosaur::getSpecies()
 	{
 		// TODO: Your code here
 		
-		return "";
+		return species_;
 	}
 	
 	void Dinosaur::setLink(std::string s)
 	{
 		// TODO: Your code here
+		link_ = s
 	}
 	std::string Dinosaur::getLink()
 	{
 		// TODO: Your code here
 		
-		return "";
+		return link_;
 	}
 	
 	///	YOUR WELCOME
