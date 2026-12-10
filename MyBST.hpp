@@ -896,8 +896,8 @@ namespace CPSC131::BST
 			if(!node) {
 				return;
 			}
-			auto leftChild = node->getLeftChild;
-			auto rightChild = node->getRightChild;
+			auto leftChild = node->getLeftChild();
+			auto rightChild = node->getRightChild();
 			callback(*this, N);
 			preorder(left_child_);
 			preorder(right_child_);
@@ -928,8 +928,8 @@ namespace CPSC131::BST
 			if(!node) {
 				return;
 			}
-			auto leftChild = node->getLeftChild;
-			auto rightChild = node->getRightChild;
+			auto leftChild = node->getLeftChild();
+			auto rightChild = node->getRightChild();
 			in(left_child_);
 			callback(*this, N);
 			in(right_child_);
@@ -951,8 +951,8 @@ namespace CPSC131::BST
 			if(!node) {
 				return;
 			}
-			auto leftChild = node->getLeftChild;
-			auto rightChild = node->getRightChild;
+			auto leftChild = node->getLeftChild();
+			auto rightChild = node->getRightChild();
 			in(left_child_);
 			callback(*this, N);
 			in(right_child_);
