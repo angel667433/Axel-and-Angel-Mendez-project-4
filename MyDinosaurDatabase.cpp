@@ -207,7 +207,7 @@ namespace CPSC131::Databases::Dinosaurs
 	{
 		//	TODO: Your code here
 		
-		return false;
+		return tree_.empty();
 	}
 	
 	///	Clear the entire database
