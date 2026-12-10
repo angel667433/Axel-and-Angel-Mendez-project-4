@@ -1245,7 +1245,7 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		clear();
-		traverseLevelOrder([this](const MyBST<T>&, std::shared_ptr<Node> n) -> bool {
+		other.traverseLevelOrder([this](const MyBST<T>&, std::shared_ptr<Node> n) -> bool {
 			insert(n->getData());
 			return true;
 		});
