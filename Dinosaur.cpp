@@ -168,19 +168,20 @@ namespace CPSC131::Databases::Dinosaurs
 	{
 		// TODO: Your code here
 		
-		return 0;
+		return id_;
 	}
 	
 	void Dinosaur::setName(string s)
 	{
 		// TODO: Your code here
+		name_ = s
 	}
 	
 	string Dinosaur::getName()
 	{
 		// TODO: Your code here
 		
-		return "";
+		return name_;
 	}
 	
 	void Dinosaur::setDiet(string s)
