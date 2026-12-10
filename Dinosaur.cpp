@@ -22,6 +22,17 @@ namespace CPSC131::Databases::Dinosaurs
 	Dinosaur::Dinosaur()
 	{
 		// TODO: Your code here
+		id_ = 0;
+		name_ = "";
+		diet_ = "";
+		period_ = "";
+		lived_in_ = "";
+		type_ = "";
+		length_ = "";
+		taxonomy_ = "";
+		named_by_ = "";
+		species_ = "";
+		link_ = "";
 	}
 	
 	///	Copy Constructor (Copy CTOR)
