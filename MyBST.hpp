@@ -409,10 +409,10 @@ namespace CPSC131::BST
 		left_child_ = nullptr;
 		right_child_ = nullptr;
 
-		if (clearedR->parent_.get() == this && clearedR != nullptr) {
+		if (clearedR != nullptr && clearedR->parent_.get() == this) {
 			clearedR->parent_ = nullptr;
 		}
-		if (clearedL->parent_.get() == this && clearedL != nullptr) {
+		if (clearedL != nullptr && clearedL->parent_.get() == this) {
 			clearedL->parent_ = nullptr;
 		}
 		if (clearedP != nullptr) {
