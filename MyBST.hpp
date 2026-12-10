@@ -971,6 +971,17 @@ namespace CPSC131::BST
 	)
 	{
 		//	TODO: Your code here
+		std::function<void(std::shared_ptr<Node>)> post = [this, &callback, &post](std:shared_ptr<Node> node) {
+			if(!node) {
+				return;
+			}
+			auto leftChild = node->getLeftChild();
+			auto rightChild = node->getRightChild();
+			post(left_child_);
+			post(right_child_);
+			callback(*this, N);
+		};
+		post(root_);
 	}
 	
 	/**
