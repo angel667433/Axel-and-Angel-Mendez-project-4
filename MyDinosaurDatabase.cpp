@@ -39,6 +39,7 @@ namespace CPSC131::Databases::Dinosaurs
 	void MyDinosaurDatabase::insert(const Dinosaur& dino)
 	{
 		//	TODO: Your code here
+		tree_->insert(dino);
 	}
 	
 	///	Check if a Dinosaur record exists in the database
