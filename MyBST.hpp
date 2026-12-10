@@ -809,6 +809,9 @@ namespace CPSC131::BST
 	{
 		//	TODO: Your code here
 		
+		if(node != nullptr && getChildCount(node) == 2) {
+			return true;
+		}
 		return false;
 	}
 	
