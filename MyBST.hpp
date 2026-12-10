@@ -1026,6 +1026,11 @@ namespace CPSC131::BST
 	void MyBST<T>::clear()
 	{
 		//	TODO: Your code here
+		traversePostOrder([](MyBST<T>&, std::shared_ptr<Node> n)) {
+			n->clear();
+		}
+		root_ = nullptr;
+		size_ = 0;
 	}
 	
 	///	Return true if the Tree is empty
