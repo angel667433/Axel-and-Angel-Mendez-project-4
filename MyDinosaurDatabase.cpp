@@ -199,7 +199,7 @@ namespace CPSC131::Databases::Dinosaurs
 	{
 		//	TODO: Your code here
 		
-		return 0;
+		 return tree_.size();
 	}
 	
 	///	Return true if the database if empty; false otherwise
