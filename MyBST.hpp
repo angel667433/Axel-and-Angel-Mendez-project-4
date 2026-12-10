@@ -1244,7 +1244,11 @@ namespace CPSC131::BST
 	class MyBST<T>& MyBST<T>::operator=(const MyBST<T>& other)
 	{
 		//	TODO: Your code here
-		
+		clear();
+		traverseLevelOrder([this](const MyBST<T>&, std::shared_ptr<Node> n) -> bool {
+			insert(node->getData());
+			return true;
+		});
 		return *this;
 	}
 	
